@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 170｜Black and Rust-red Dry-media Spot: compresses the most recognisable subject of a photo into a very small editorial spot illustration drawn with a few bold, gestural strokes in dry media — crayon, oil pastel, coarse graphite or china marker dragged across the paper, with broken, skewed and overlapping lines, smudges, gaps and unfilled areas. Strict two-colour palette: charcoal black carries the structure and weight, rust or brick red picks out only a few spots by rhythm rather than real colour, on warm grey-white paper. No background frame, colour panel or extra colours; huge empty paper and a few small words in black or rust red. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-170 or asks for a black-and-red crayon sketch, dry-media spot illustration or gestural two-colour drawing from a photo.",
-  "short_description": "黑锈红干笔小景志：只用炭黑和一点锈红，以几笔粗粝蜡笔把照片主体画成极小的插图",
+  "short_description": "炭黑锈红孤影·油画棒干擦·刊物补白图：只用炭黑和一点锈红，以几笔粗粝蜡笔把照片主体画成极小的插图",
   "zh-CN": {
-    "name": "黑锈红干笔小景志",
+    "name": "炭黑锈红孤影·油画棒干擦·刊物补白图",
+    "old_name": "黑锈红干笔小景志",
+    "open": "满屏杂景都退了场。粗纹纸上只剩炭黑蜡笔蹭出的画面、几笔锈红，还有几行小字。",
+    "points": [
+      {
+        "title": "红日和水纹接上了",
+        "text": "逆光天鹅那张，原图没拍到太阳，成品在天鹅身后添了一轮锈红圆日。身下的水纹也染了几道同样的红，水里的反光就有了来处。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "把纸面留出来当云",
+        "text": "纸面自己就能顶替底色。笑脸白云那张，蓝天没画，云朵里面也不涂，只用一圈断续的炭黑线把轮廓围出来，纸底就直接成了云身。线断开的地方，云和纸连成一片，看着更轻。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "炭黑管轮廓和结构，负责托底。锈红不管原物颜色，专挑花朵、翼尖或山坡局部抢眼。写提示词定死双色限制，炭黑占大头，锈红点几笔就行。",
+    "trick_prompt": "暖灰白粗纹纸一角画一小块干性蜡笔插画，留大片空白；炭黑粗笔勾轮廓并允许断线露白，铁锈红局部点染，配极小短句。",
+    "when": "背景杂、中心又清楚的照片就能用：路边的车、推车的人、山脚的小店，或者一只鸟。",
     "tagline": "只用炭黑和一点锈红，几笔粗粝的蜡笔就把照片主角画成一枚极小的插图。",
     "look": "照片里最好认的主体被压成一枚很小的插图，只用少量有力的线条和色块画成，像蜡笔、油画棒、粗石墨或油性记号笔在纸上摩擦出来：断线、歪斜、重叠、擦痕、露白、没涂满都留着。颜色严格只有两种：炭黑负责结构和重量，铁锈红或砖红只点在少数位置，不按物体的真实颜色，而按节奏分布；纸是暖灰白。四周没有背景框、色块底板，大片空纸直接构成画面。少量小字用炭黑或锈红，安静地放在留白里。",
     "traits": [
