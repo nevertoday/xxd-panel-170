@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 170｜Black and Rust-red Dry-media Spot: compresses the most recognisable subject of a photo into a very small editorial spot illustration drawn with a few bold, gestural strokes in dry media — crayon, oil pastel, coarse graphite or china marker dragged across the paper, with broken, skewed and overlapping lines, smudges, gaps and unfilled areas. Strict two-colour palette: charcoal black carries the structure and weight, rust or brick red picks out only a few spots by rhythm rather than real colour, on warm grey-white paper. No background frame, colour panel or extra colours; huge empty paper and a few small words in black or rust red. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-170 or asks for a black-and-red crayon sketch, dry-media spot illustration or gestural two-colour drawing from a photo.",
+  "skill_description": "XXD Panel 170｜Lone Charcoal-Rust Figure · Dry Oil Pastel · Magazine Filler: compresses the most recognisable subject of a photo into a very small editorial spot illustration drawn with a few bold, gestural strokes in dry media — crayon, oil pastel, coarse graphite or china marker dragged across the paper, with broken, skewed and overlapping lines, smudges, gaps and unfilled areas. Strict two-colour palette: charcoal black carries the structure and weight, rust or brick red picks out only a few spots by rhythm rather than real colour, on warm grey-white paper. No background frame, colour panel or extra colours; huge empty paper and a few small words in black or rust red. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-170 or asks for a black-and-red crayon sketch, dry-media spot illustration or gestural two-colour drawing from a photo.",
   "short_description": "炭黑锈红孤影·油画棒干擦·刊物补白图：只用炭黑和一点锈红，以几笔粗粝蜡笔把照片主体画成极小的插图",
   "zh-CN": {
     "name": "炭黑锈红孤影·油画棒干擦·刊物补白图",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Black and Rust-red Dry-media Spot",
+    "name": "Lone Charcoal-Rust Figure · Dry Oil Pastel · Magazine Filler",
+    "old_name": "Black and Rust-red Dry-media Spot",
+    "open": "The busy scene falls away. On rough paper, all that remains is a charcoal-black crayon drawing, a few rust-red marks, and a few lines of tiny lettering.",
+    "points": [
+      {
+        "title": "The red sun meets the ripples",
+        "text": "In the backlit swan image, the original photo has no sun. The finished piece adds a rust-red circle behind the swan. Matching red strokes in the ripples below tie the reflected light back to the sun.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "Let the paper become the cloud",
+        "text": "The paper itself can stand in for the base colour. In the smiling cloud image, the blue sky is left unpainted, and the cloud stays bare inside too. A broken charcoal-black line traces its edge, so the paper becomes the cloud. Where the line breaks, cloud and paper blend together, making it feel lighter.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "Charcoal black handles the outlines and structure, anchoring the image. Rust red ignores an object's real colour and picks out only small areas of a flower, a wingtip, or a hillside. Lock the prompt to two colours: mostly charcoal black, with just a few rust-red strokes.",
+    "trick_prompt": "A small dry-crayon illustration in one corner of warm grey-white rough paper, with lots of blank space; thick charcoal-black lines outline the shapes and may break to reveal the paper; selective rust-red tinting; a very small phrase.",
+    "when": "Use this with a photo that has a busy background and a clear subject: a car by the roadside, someone pushing a cart, a little shop at the foot of a mountain, or a bird.",
     "tagline": "Draws the star of your photo as a tiny spot illustration in a few rough crayon strokes of charcoal black and a little rust red.",
     "look": "The most recognisable subject is compressed into a very small illustration made of just a few bold lines and patches, as if crayon, oil pastel, coarse graphite or a china marker had been dragged across the paper: broken, skewed and overlapping strokes, smudges, flecks of bare paper and unfilled areas all stay. The palette is strictly two colours: charcoal black for structure and weight, and rust or brick red on only a few spots, placed by rhythm rather than by the object's real colour, on warm grey-white paper. There is no background frame or colour panel; the wide bare paper is part of the picture. A few small words in black or rust red sit quietly in the white space.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "黒と錆赤のドライメディア小景",
-    "tagline": "炭黒とわずかな錆赤だけで、ざらついたクレヨンの数筆で写真の主役をごく小さな挿絵にします。",
+    "name": "炭黒と錆色の孤影・オイルパステルのかすれ・雑誌のカット",
+    "old_name": "黒と錆赤のドライメディア小景",
+    "open": "画面いっぱいの雑多な景色は、すっと引いています。ざらついた紙には、炭黒のクレヨンをこすって描いた絵と、錆色の赤が数筆、それに小さな文字が数行だけ残っています。",
+    "points": [
+      {
+        "title": "赤い太陽が水面につながる",
+        "text": "逆光の白鳥の絵です。元の写真に太陽は写っていません。仕上がりでは白鳥の後ろに錆色の赤い丸い太陽を描き足し、その下の水面の模様にも同じ赤を数か所入れています。水面に映る光にも、どこから来たのかが感じられます。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "紙の色を雲にする",
+        "text": "紙そのものを背景色にできます。笑顔の雲の絵では、青空は描かず、雲の内側も塗りません。途切れた炭黒の線で輪郭を囲むだけで、紙の色がそのまま雲になります。線が切れたところで雲と紙がつながり、軽やかに見えます。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "炭黒で輪郭と形を描き、絵の土台にします。元の色にはこだわらず、花や翼の先、山の斜面など一部だけを錆色の赤で目立たせます。プロンプトでは2色に絞り、炭黒を主役にして、錆色の赤は数筆だけにします。",
+    "trick_prompt": "暖かみのある灰白色で、ざらついた紙の一角に小さな乾いた質感のクレヨン画を描く。広い余白を残す。炭黒の太い線で輪郭を描き、線を途切れさせて紙の色を見せる。錆色の赤を部分的に差し色として入れ、ごく小さな文字で短い文を添える。",
+    "when": "背景がごちゃついていても、中心がはっきりした写真なら使えます。道端の車、カートを押す人、山のふもとの小さな店、鳥などです。",
+    "tagline": "炭黒と錆色の赤だけを使い、ざらついたクレヨンの数筆で、写真の主役を小さな挿絵に描きます。",
     "look": "写真でいちばん目立つ主役を、少ない力強い線と色面だけのごく小さな挿絵に縮めます。クレヨン、オイルパステル、粗い黒鉛、チャイナマーカーを紙にこすりつけたようで、途切れ、傾き、重なり、こすれ、紙の白の抜け、塗り残しがそのまま残ります。色は厳密に二色で、炭黒が構造と重みを担い、錆赤やレンガ色は物の本当の色ではなくリズムに合わせて数か所にだけ置かれ、紙は温かい灰白です。背景の枠や色の台紙はなく、広い紙そのものが画面の一部になります。炭黒か錆赤の小さな言葉が余白に静かに少し入ります。",
     "traits": [
-      "ごく小さな図形",
-      "大きな筆致と少ない細部",
-      "ざらついた乾いた画材",
+      "極小の図柄",
+      "太い筆触、少ない細部",
+      "乾いた粗いタッチ",
       "炭黒が主役",
-      "錆赤の差し色"
+      "錆色の赤を差し色に"
     ],
     "good": [
       "数筆でとらえられる印象的なポーズの主役：走る犬、踊る人、カラス",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "검정과 녹슨 빨강의 거친 작은 삽화",
-    "tagline": "숯검정과 약간의 녹슨 빨강만으로, 거친 크레용 몇 획에 사진 속 주인공을 아주 작은 삽화로 그립니다.",
+    "name": "숯빛 녹빛 실루엣 · 오일 파스텔 드라이 터치 · 잡지 컷",
+    "old_name": "검정과 녹슨 빨강의 거친 작은 삽화",
+    "open": "화면을 가득 채운 잡다한 풍경은 자취를 감춰요. 거친 종이 위에는 숯검정 크레용으로 문질러 낸 그림과 녹슨 붉은색 몇 획, 작은 글줄만 남아요.",
+    "points": [
+      {
+        "title": "붉은 해와 물결이 이어져요",
+        "text": "역광을 받은 백조 사진에는 원래 해가 찍히지 않았어요. 완성된 그림에는 백조 뒤로 녹슨 붉은 원 하나가 더해졌어요. 백조 아래 물결에도 같은 붉은색을 몇 군데 더해 물 위 반짝임이 어디서 왔는지 보여줘요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "종이 바탕을 구름으로 남겨요",
+        "text": "종이 자체가 구름의 바탕색을 대신할 수 있어요. 웃는 얼굴 구름 그림은 파란 하늘을 그리지 않고, 구름 안도 칠하지 않아요. 끊어진 숯검정 선으로 윤곽만 둘러 종이 바탕이 그대로 구름 몸체가 되게 해요. 선이 끊긴 곳에서는 구름과 종이가 하나로 이어져 더 가볍게 보여요.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "숯검정은 윤곽과 구조를 잡고 그림을 받쳐줘요. 녹슨 듯한 붉은색은 사물의 원래 색을 따르지 않고 꽃이나 날개 끝, 산비탈 일부에만 더해 시선을 끌어요. 프롬프트에서 두 색만 쓰도록 정해요. 숯검정이 대부분을 차지하고 녹슨 붉은색은 몇 획만 들어가면 돼요.",
+    "trick_prompt": "따뜻한 회백색의 거친 종이 한쪽에 작은 건식 크레용 삽화를 그리고 넓은 여백을 남김; 숯검정 크레용의 굵은 선으로 윤곽을 그리되 선을 끊어 종이 바탕이 드러나게 함, 녹슨 듯한 붉은색으로 일부만 부분 포인트 채색, 아주 작고 짧은 문구",
+    "when": "배경은 복잡하지만 중심 대상은 분명한 사진에 쓸 수 있어요. 길가의 차, 수레를 미는 사람, 산기슭의 작은 가게나 새 한 마리 같은 장면이요.",
+    "tagline": "숯검정과 약간의 녹슨 붉은색만으로, 거친 크레용 몇 획을 더해 사진의 주인공을 아주 작은 삽화로 그려요.",
     "look": "사진에서 가장 알아보기 쉬운 주인공을 힘 있는 선과 색면 몇 개뿐인 아주 작은 삽화로 줄입니다. 크레용, 오일 파스텔, 거친 흑연, 차이나 마커를 종이에 문지른 듯 끊김, 기울어짐, 겹침, 문지른 자국, 드러난 종이, 덜 칠한 곳이 그대로 남습니다. 색은 엄격히 두 가지로, 숯검정이 구조와 무게를 맡고, 녹슨 빨강이나 벽돌색은 물체의 실제 색이 아니라 리듬에 따라 몇 군데에만 찍히며, 종이는 따뜻한 회백색입니다. 배경 틀이나 색 받침은 없고 넓은 빈 종이가 곧 화면의 일부입니다. 숯검정이나 녹슨 빨강의 작은 글이 여백에 조용히 조금 들어갑니다.",
     "traits": [
       "아주 작은 그림",
-      "큰 획과 적은 세부",
-      "거친 건식 재료",
-      "숯검정 중심",
-      "녹슨 빨강 포인트"
+      "큼직한 터치와 적은 디테일",
+      "건조하고 거친 터치",
+      "숯검정이 주조색",
+      "녹슨 붉은색 포인트"
     ],
     "good": [
       "몇 획으로 잡히는 뚜렷한 자세의 주인공: 달리는 개, 춤추는 사람, 까마귀",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "رسم صغير بخامات جافة بالأسود والأحمر الصدئ",
-    "tagline": "يرسم بطل صورتك رسماً صغيراً جداً بضربات قليلة خشنة بأقلام الشمع، بالأسود الفحمي وقليل من الأحمر الصدئ.",
+    "name": "هيئة وحيدة بالفحمي والصدئ · باستيل زيتي جاف · رسم صغير لمجلة",
+    "old_name": "رسم صغير بخامات جافة بالأسود والأحمر الصدئ",
+    "open": "تراجعت تفاصيل المشهد المزدحم حتى لم يبقَ على الورق الخشن سوى رسم حكّته ألوان الباستيل الزيتي بلون الفحم، وبضع لمسات حمراء صدئة، وبضعة أسطر من كلمات صغيرة.",
+    "points": [
+      {
+        "title": "الشمس الحمراء تلتقي بتموجات الماء",
+        "text": "في صورة البجعة أمام الضوء، لم تلتقط الصورة الأصلية الشمس. أضاف الرسم النهائي قرصاً أحمر صدئاً خلف البجعة. ولُوّنت بعض تموجات الماء تحتها بالأحمر نفسه، فصار لانعكاس الضوء في الماء مصدراً واضحاً.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "الورق يصير غيمة",
+        "text": "يمكن للورق نفسه أن يحل محل لون الخلفية. في صورة الغيمة البيضاء ذات الوجه المبتسم، لم تُرسم السماء الزرقاء، ولم يُلوَّن داخل الغيمة أيضاً؛ ورُسم حولها خط فحمي أسود متقطع، فصار لون الورق جسم الغيمة. وعند انقطاع الخط، تتصل الغيمة بالورق وتبدو أخف.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "يتولى الفحم الأسود رسم الحدود والبنية، ويشكّل طبقة الأساس في الرسم. لا يلتزم الأحمر الصدئ بألوان الأشياء الأصلية؛ بل يبرز مواضع صغيرة مثل زهرة أو طرف جناح أو جزء من منحدر. عند كتابة الموجّه، حدّد لونين فقط: ليكن الفحم هو الغالب، ولا تستخدم الأحمر الصدئ إلا في بضع لمسات.",
+    "trick_prompt": "زاوية من ورق خشن بلون أبيض رمادي دافئ، عليها مساحة صغيرة من رسم توضيحي بالباستيل الزيتي بملمس جاف، مع ترك مساحة واسعة فارغة؛ حدود بخطوط سميكة بلون الفحم مع السماح بانقطاعها وظهور بياض الورق، وتلوين جزئي بلمسات لونية بالأحمر الصدئ، مع عبارة قصيرة جداً.",
+    "when": "يناسب الصور ذات الخلفية المزدحمة والمركز الواضح: سيارة على جانب الطريق، أو شخص يدفع عربة، أو متجر صغير عند سفح جبل، أو طائر.",
+    "tagline": "يحوّل بطل الصورة إلى رسم توضيحي بالغ الصغر ببضع ضربات خشنة من الألوان الشمعية، بالفحمي وقليل من الأحمر الصدئ.",
     "look": "يُختزل أوضح عنصر في الصورة إلى رسم صغير جداً من خطوط وبقع جريئة قليلة، كأن قلم شمع أو باستيل زيتي أو غرافيت خشن أو قلم تحديد شمعي جُرّ على الورق: تبقى الخطوط المتقطعة والمائلة والمتراكبة وآثار الفرك ونقاط الورق العاري والمساحات غير المملوءة. الألوان اثنان فقط بصرامة: الأسود الفحمي للبنية والثقل، والأحمر الصدئ أو الطوبي على مواضع قليلة فقط، يُوزَّع حسب الإيقاع لا حسب لون الشيء الحقيقي، على ورق أبيض رمادي دافئ. لا إطار للخلفية ولا لوحة لونية، فالورق العاري الواسع جزء من الصورة. وتقع كلمات صغيرة قليلة بالأسود أو الأحمر الصدئ بهدوء في الفراغ.",
     "traits": [
-      "رسم صغير جداً",
-      "ضربات كبيرة وتفاصيل قليلة",
-      "خامات جافة خشنة",
-      "الأسود الفحمي أولاً",
-      "لمسة أحمر صدئ"
+      "رسم بالغ الصغر",
+      "ضربات عريضة وتفاصيل قليلة",
+      "ملمس جاف وخشن",
+      "الفحمي هو اللون الغالب",
+      "الأحمر الصدئ لون خاص"
     ],
     "good": [
       "عناصر بوضعيات قوية تلتقطها ضربات قليلة: كلب يركض، شخص يرقص، غراب",

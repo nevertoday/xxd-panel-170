@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 170｜Black and Rust-red Dry-media Spot
+# XXD Panel 170｜Lone Charcoal-Rust Figure · Dry Oil Pastel · Magazine Filler
 
 **Draws the star of your photo as a tiny spot illustration in a few rough crayon strokes of charcoal black and a little rust red.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The busy scene falls away. On rough paper, all that remains is a charcoal-black crayon drawing, a few rust-red marks, and a few lines of tiny lettering.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="The red sun meets the ripples"><br><strong>The red sun meets the ripples</strong><br>In the backlit swan image, the original photo has no sun. The finished piece adds a rust-red circle behind the swan. Matching red strokes in the ripples below tie the reflected light back to the sun.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="Let the paper become the cloud"><br><strong>Let the paper become the cloud</strong><br>The paper itself can stand in for the base colour. In the smiling cloud image, the blue sky is left unpainted, and the cloud stays bare inside too. A broken charcoal-black line traces its edge, so the paper becomes the cloud. Where the line breaks, cloud and paper blend together, making it feel lighter.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Charcoal black handles the outlines and structure, anchoring the image. Rust red ignores an object's real colour and picks out only small areas of a flower, a wingtip, or a hillside. Lock the prompt to two colours: mostly charcoal black, with just a few rust-red strokes.
+
+Copy this line:
+
+> A small dry-crayon illustration in one corner of warm grey-white rough paper, with lots of blank space; thick charcoal-black lines outline the shapes and may break to reveal the paper; selective rust-red tinting; a very small phrase.
+
+**When to use it:** Use this with a photo that has a busy background and a clear subject: a car by the roadside, someone pushing a cart, a little shop at the foot of a mountain, or a bird.
+
+**Formerly:** Black and Rust-red Dry-media Spot<br>**Keywords:** Tiny drawing · Big strokes, little detail · Rough dry media · Charcoal-led · Rust-red accent
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 170 prompt.
 
-- **What it looks like:** The most recognisable subject is compressed into a very small illustration made of just a few bold lines and patches, as if crayon, oil pastel, coarse graphite or a china marker had been dragged across the paper: broken, skewed and overlapping strokes, smudges, flecks of bare paper and unfilled areas all stay. The palette is strictly two colours: charcoal black for structure and weight, and rust or brick red on only a few spots, placed by rhythm rather than by the object's real colour, on warm grey-white paper. There is no background frame or colour panel; the wide bare paper is part of the picture. A few small words in black or rust red sit quietly in the white space.
-- **Keywords:** Tiny drawing · Big strokes, little detail · Rough dry media · Charcoal-led · Rust-red accent
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
